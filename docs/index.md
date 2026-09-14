@@ -69,7 +69,7 @@ The Bytepluscc provider first resolves source credentials and then optionally us
 
 ### Static credentials
 
-Static credentials can be provided by adding an public_key and private_key in-line in the bytepluscc provider block:
+Static credentials can be provided by adding `access_key` and `secret_key` in-line in the `bytepluscc` provider block:
 
 > **Warning**:
 > Hard-coded credentials are not recommended in any Terraform configuration and risks secret leakage should this file ever be committed to a public version control system.
@@ -84,6 +84,9 @@ Static credentials can be provided by adding an public_key and private_key in-li
     - If complete AK/SK and Profile inputs are both present, AK/SK takes precedence and the provider returns a warning
     - A partial AK/SK pair is not a usable source and does not override Profile inputs
     - The `file_path` parameter is optional. If not specified, the default file `~/.byteplus/config.json` is used
+    - An IAM role Profile can be used as the source for Provider-level `assume_role`, subject to the source identity's STS permissions and the target role's trust policy
+
+**IAM role Profile terminology and compatibility:** BytePlus uses IAM roles identified by TRNs, so this authentication method is referred to as `iamroletrn`. The currently pinned BytePlus Go SDK v1.0.68 still requires the legacy JSON value `"mode": "ramrolearn"` in CLI Profile files and does not recognize `"mode": "iamroletrn"`. Keep the existing `mode` value until the SDK supports the new name. This terminology correction does not change Profile parsing, the `assume_role_trn` Terraform attribute, or Terraform state.
 
 Usage:
 
@@ -239,7 +242,7 @@ The resolved route is captured for the STS endpoint when credentials are constru
 
 Required:
 
-- `assume_role_trn` (String) he TRN of the role to assume.
+- `assume_role_trn` (String) The TRN of the BytePlus IAM role to assume.
 
 Optional:
 
