@@ -86,7 +86,7 @@ Static credentials can be provided by adding `access_key` and `secret_key` in-li
     - The `file_path` parameter is optional. If not specified, the default file `~/.byteplus/config.json` is used
     - An IAM role Profile can be used as the source for Provider-level `assume_role`, subject to the source identity's STS permissions and the target role's trust policy
 
-**IAM role Profile terminology and compatibility:** BytePlus uses IAM roles identified by TRNs, so this authentication method is referred to as `iamroletrn`. The currently pinned BytePlus Go SDK v1.0.68 still requires the legacy JSON value `"mode": "ramrolearn"` in CLI Profile files and does not recognize `"mode": "iamroletrn"`. Keep the existing `mode` value until the SDK supports the new name. This terminology correction does not change Profile parsing, the `assume_role_trn` Terraform attribute, or Terraform state.
+**IAM role Profile:** A CLI Profile with `"mode": "iamrole"` uses its `access-key` and `secret-key` to assume `trn:iam::<account-id>:role/<role-name>` through STS AssumeRole; `account-id` and `role-name` are required. This does not change the `assume_role_trn` Terraform attribute or Terraform state.
 
 Usage:
 
