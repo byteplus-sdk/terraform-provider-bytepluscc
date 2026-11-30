@@ -3,7 +3,7 @@ module github.com/byteplus-sdk/terraform-provider-bytepluscc
 go 1.25.8
 
 require (
-	github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.68
+	github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.88
 	github.com/google/go-cmp v0.7.0
 	github.com/hashicorp/cli v1.1.7
 	github.com/hashicorp/go-hclog v1.6.3
