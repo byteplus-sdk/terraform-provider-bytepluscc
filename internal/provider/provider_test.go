@@ -1029,3 +1029,39 @@ func receiveString(t *testing.T, values <-chan string, description string) strin
 		return ""
 	}
 }
+
+// TestBuildSourceCredentialsResolvesIAMRoleProfileModes verifies that the pinned
+// SDK resolves IAM role Profiles, including the legacy mode name that existing
+// CLI Profile files may still contain. The Profile omits account-id, so the SDK
+// fails its own validation before sending any STS request.
+func TestBuildSourceCredentialsResolvesIAMRoleProfileModes(t *testing.T) {
+	for _, mode := range []string{"iamrole", "IamRole", "ramrolearn", "RamRoleArn"} {
+		t.Run(mode, func(t *testing.T) {
+			profilePath := writeProfileConfig(t, fmt.Sprintf(`{
+				"profiles": {
+					"role": {
+						"mode": %q,
+						"access-key": "source-ak",
+						"secret-key": "source-sk",
+						"role-name": "terraform-execution"
+					}
+				}
+			}`, mode))
+
+			config := credentialTestConfigModel()
+			config.Profile = types.StringValue("role")
+			config.FilePath = types.StringValue(profilePath)
+			source, diags := buildSourceCredentials(config)
+			if diags.HasError() || source == nil {
+				t.Fatalf("buildSourceCredentials: credentials=%v diagnostics=%v", source, diags)
+			}
+			_, err := source.Get()
+			if err == nil {
+				t.Fatal("expected the SDK to reject the Profile without account-id")
+			}
+			if !strings.Contains(err.Error(), "account-id (required for iamrole mode)") {
+				t.Fatalf("mode %q was not resolved as an IAM role Profile: %v", mode, err)
+			}
+		})
+	}
+}
