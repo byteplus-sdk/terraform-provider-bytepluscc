@@ -1,1 +1,1 @@
-$ terraform import bytepluscc_waf_host_group.example "host_group_id"
+$ terraform import bytepluscc_waf_host_group.example "host_group_id|waf_instance_id"

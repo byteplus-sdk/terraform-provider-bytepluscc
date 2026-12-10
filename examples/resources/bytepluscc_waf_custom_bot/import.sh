@@ -1,1 +1,1 @@
-$ terraform import bytepluscc_waf_custom_bot.example "host|bot_id"
+$ terraform import bytepluscc_waf_custom_bot.example "host|bot_id|waf_instance_id"
