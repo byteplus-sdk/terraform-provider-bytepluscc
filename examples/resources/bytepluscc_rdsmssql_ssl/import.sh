@@ -1,0 +1,1 @@
+$ terraform import bytepluscc_rdsmssql_ssl.example "instance_id"

@@ -1246,3 +1246,7 @@ resource_schema "byteplus_organization_delegated_administrator" {
 resource_schema "byteplus_cloudmonitor_aggregation_policy" {
   cloudcontrol_type_name = "Byteplus::CloudMonitor::AggregationPolicy"
 }
+
+resource_schema "byteplus_rdsmssql_ssl" {
+  cloudcontrol_type_name = "Byteplus::RDSMsSQL::Ssl"
+}

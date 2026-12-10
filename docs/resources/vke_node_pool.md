@@ -21,16 +21,18 @@ resource "bytepluscc_vke_node_pool" "VKENodePoolDemo" {
     priority         = 10
     subnet_policy    = "ZoneBalance"
   }
-  cluster_id = "cd6gojxxxxxxxxxxx"
+  cluster_id = "cdcbv8cxxxxxxxxxxx"
   kubernetes_config = {
     auto_sync_disabled = false
     containerd_config = {
       insecure_registries = [
-      "example.com"]
+        "example.com"
+      ]
       registry_proxy_configs = [
         {
           proxy_endpoints = [
-          "https://example.com:8080"]
+            "https://example.com:8080"
+          ]
           registry = "example.com:8080"
         }
       ]
@@ -44,6 +46,11 @@ resource "bytepluscc_vke_node_pool" "VKENodePoolDemo" {
           value = "15%"
         }
       ]
+      feature_gates = {
+        cluster_trust_bundle            = true
+        cluster_trust_bundle_projection = true
+        pod_certificate_request         = true
+      }
       kube_api_burst = 10
       kube_api_qps   = 5
       kube_reserved = [
@@ -86,7 +93,7 @@ resource "bytepluscc_vke_node_pool" "VKENodePoolDemo" {
     enabled = true
     remedy_config = {
       enabled   = true
-      remedy_id = "R20260227xxxxxxxxxxx"
+      remedy_id = "R20260228xxxxxxxxxxx"
     }
   }
   name = "test"
@@ -101,18 +108,20 @@ resource "bytepluscc_vke_node_pool" "VKENodePoolDemo" {
     }
     security = {
       security_group_ids = [
-      "sg-1a14cxqxxxxxxxxxx"]
+        "sg-37vgzaaxxxxxxxxxx"
+      ]
       security_strategies = [
-      "Hids"]
+        "Hids"
+      ]
       login = {
-        ssh_key_pair_name = "MigrationKey-job-yecd7xxxxxxxxxx"
+        ssh_key_pair_name = "ccapi-keypair-xxxx"
       }
     }
     data_volumes = [
       {
         mount_point = "/dev/vdb"
         size        = 100
-        snapshot_id = "snap-3wvah8xxxxxxxxxx"
+        snapshot_id = "snap-3wr914xxxxxxxxxx"
         type        = "ESSD_PL0"
       }
     ]
@@ -121,16 +130,18 @@ resource "bytepluscc_vke_node_pool" "VKENodePoolDemo" {
       type = "ESSD_PL0"
     }
     additional_container_storage_enabled = true
-    deployment_set_group_number          = 0
-    deployment_set_id                    = "dps-yedy0wxxxxxxxxxx"
+    deployment_set_group_number          = 1
+    deployment_set_id                    = "dps-ye70bexxxxxxxxxx"
     hostname                             = "node-host"
-    image_id                             = "image-ybqi99xxxxxxxxxxx"
+    image_id                             = "image-yd7m36xxxxxxxxxxx"
     initialize_script                    = "YmFzaCxxxxx9maxxxxx"
     instance_name                        = "node"
     instance_type_ids = [
-    "ecs.g4il.large"]
+      "ecs.g3il.large"
+    ]
     name_prefix          = "name-prefix"
     network_traffic_mode = "Standard"
+    pre_script           = "IyEvYmluL2Jhc2gKZWNobyBwcmUtc2NyaXB0Cg=="
     project_name         = "default"
     public_access_config = {
       billing_type = 2
@@ -139,7 +150,8 @@ resource "bytepluscc_vke_node_pool" "VKENodePoolDemo" {
     }
     public_access_enabled = false
     subnet_ids = [
-    "subnet-ijifxxxxxo8cuxxxxx"]
+      "subnet-lcl25txxxxxxxxxxx"
+    ]
     tags = [
       {
         key   = "key"
