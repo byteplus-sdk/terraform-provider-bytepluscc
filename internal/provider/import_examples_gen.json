@@ -1538,5 +1538,10 @@
         "resource": "bytepluscc_cloudmonitor_aggregation_policy",
         "identifier": ["ResourceId"],
         "path": "./examples/resources/bytepluscc_cloudmonitor_aggregation_policy/import.sh"
+    },
+    {
+        "resource": "bytepluscc_rdsmssql_ssl",
+        "identifier": ["InstanceId"],
+        "path": "./examples/resources/bytepluscc_rdsmssql_ssl/import.sh"
     }
 ]
