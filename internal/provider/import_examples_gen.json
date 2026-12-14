@@ -1543,5 +1543,15 @@
         "resource": "bytepluscc_rdsmssql_ssl",
         "identifier": ["InstanceId"],
         "path": "./examples/resources/bytepluscc_rdsmssql_ssl/import.sh"
+    },
+    {
+        "resource": "bytepluscc_cloudtrail_trail",
+        "identifier": ["TrailName"],
+        "path": "./examples/resources/bytepluscc_cloudtrail_trail/import.sh"
+    },
+    {
+        "resource": "bytepluscc_securitycenter_baseline_check_config",
+        "identifier": ["ConfigId"],
+        "path": "./examples/resources/bytepluscc_securitycenter_baseline_check_config/import.sh"
     }
 ]

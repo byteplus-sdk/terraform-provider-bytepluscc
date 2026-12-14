@@ -1,0 +1,1 @@
+$ terraform import bytepluscc_securitycenter_baseline_check_config.example "config_id"

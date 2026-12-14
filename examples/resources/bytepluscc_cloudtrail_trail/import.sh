@@ -1,0 +1,1 @@
+$ terraform import bytepluscc_cloudtrail_trail.example "trail_name"

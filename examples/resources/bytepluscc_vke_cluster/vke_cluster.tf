@@ -37,7 +37,6 @@ resource "bytepluscc_vke_cluster" "VKEClusterDemo" {
     control_plane_config = {
       kube_api_server_config = {
         feature_gates = {
-          # 1.36 对应以下 3 个开关；若创建 1.34 集群则改为 image_volume / sidecar_set_serverless_pod
           cluster_trust_bundle            = true
           cluster_trust_bundle_projection = true
           pod_certificate_request         = true
