@@ -313,6 +313,7 @@
 //go:generate go run generators/resource/main.go -resource bytepluscc_rdsmssql_ssl -ccschema ../service/cloudcontrol/schemas/Byteplus_RDSMsSQL_Ssl.json -package rdsmssql -- ../byteplus/rdsmssql/ssl_resource_gen.go ../byteplus/rdsmssql/ssl_resource_gen_test.go
 //go:generate go run generators/resource/main.go -resource bytepluscc_cloudtrail_trail -ccschema ../service/cloudcontrol/schemas/Byteplus_CloudTrail_Trail.json -package cloudtrail -- ../byteplus/cloudtrail/trail_resource_gen.go ../byteplus/cloudtrail/trail_resource_gen_test.go
 //go:generate go run generators/resource/main.go -resource bytepluscc_securitycenter_baseline_check_config -ccschema ../service/cloudcontrol/schemas/Byteplus_SecurityCenter_BaselineCheckConfig.json -package securitycenter -- ../byteplus/securitycenter/baseline_check_config_resource_gen.go ../byteplus/securitycenter/baseline_check_config_resource_gen_test.go
+//go:generate go run generators/resource/main.go -resource bytepluscc_redis_ssl -ccschema ../service/cloudcontrol/schemas/Byteplus_Redis_Ssl.json -package redis -- ../byteplus/redis/ssl_resource_gen.go ../byteplus/redis/ssl_resource_gen_test.go
 
 package provider
 

@@ -1258,3 +1258,7 @@ resource_schema "byteplus_cloudtrail_trail" {
 resource_schema "byteplus_securitycenter_baseline_check_config" {
   cloudcontrol_type_name = "Byteplus::SecurityCenter::BaselineCheckConfig"
 }
+
+resource_schema "byteplus_redis_ssl" {
+  cloudcontrol_type_name = "Byteplus::Redis::Ssl"
+}
