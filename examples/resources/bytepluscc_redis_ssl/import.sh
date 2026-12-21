@@ -1,0 +1,1 @@
+$ terraform import bytepluscc_redis_ssl.example "instance_id"

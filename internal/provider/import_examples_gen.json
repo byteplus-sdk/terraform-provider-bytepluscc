@@ -1553,5 +1553,10 @@
         "resource": "bytepluscc_securitycenter_baseline_check_config",
         "identifier": ["ConfigId"],
         "path": "./examples/resources/bytepluscc_securitycenter_baseline_check_config/import.sh"
+    },
+    {
+        "resource": "bytepluscc_redis_ssl",
+        "identifier": ["InstanceId"],
+        "path": "./examples/resources/bytepluscc_redis_ssl/import.sh"
     }
 ]

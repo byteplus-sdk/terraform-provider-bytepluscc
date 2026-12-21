@@ -313,6 +313,7 @@
 //go:generate go run generators/singular-data-source/main.go -data-source bytepluscc_rdsmssql_ssl -ccschema ../service/cloudcontrol/schemas/Byteplus_RDSMsSQL_Ssl.json -package rdsmssql ../byteplus/rdsmssql/ssl_singular_data_source_gen.go ../byteplus/rdsmssql/ssl_singular_data_source_gen_test.go
 //go:generate go run generators/singular-data-source/main.go -data-source bytepluscc_cloudtrail_trail -ccschema ../service/cloudcontrol/schemas/Byteplus_CloudTrail_Trail.json -package cloudtrail ../byteplus/cloudtrail/trail_singular_data_source_gen.go ../byteplus/cloudtrail/trail_singular_data_source_gen_test.go
 //go:generate go run generators/singular-data-source/main.go -data-source bytepluscc_securitycenter_baseline_check_config -ccschema ../service/cloudcontrol/schemas/Byteplus_SecurityCenter_BaselineCheckConfig.json -package securitycenter ../byteplus/securitycenter/baseline_check_config_singular_data_source_gen.go ../byteplus/securitycenter/baseline_check_config_singular_data_source_gen_test.go
+//go:generate go run generators/singular-data-source/main.go -data-source bytepluscc_redis_ssl -ccschema ../service/cloudcontrol/schemas/Byteplus_Redis_Ssl.json -package redis ../byteplus/redis/ssl_singular_data_source_gen.go ../byteplus/redis/ssl_singular_data_source_gen_test.go
 
 package provider
 
