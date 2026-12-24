@@ -314,6 +314,9 @@
 //go:generate go run generators/resource/main.go -resource bytepluscc_cloudtrail_trail -ccschema ../service/cloudcontrol/schemas/Byteplus_CloudTrail_Trail.json -package cloudtrail -- ../byteplus/cloudtrail/trail_resource_gen.go ../byteplus/cloudtrail/trail_resource_gen_test.go
 //go:generate go run generators/resource/main.go -resource bytepluscc_securitycenter_baseline_check_config -ccschema ../service/cloudcontrol/schemas/Byteplus_SecurityCenter_BaselineCheckConfig.json -package securitycenter -- ../byteplus/securitycenter/baseline_check_config_resource_gen.go ../byteplus/securitycenter/baseline_check_config_resource_gen_test.go
 //go:generate go run generators/resource/main.go -resource bytepluscc_redis_ssl -ccschema ../service/cloudcontrol/schemas/Byteplus_Redis_Ssl.json -package redis -- ../byteplus/redis/ssl_resource_gen.go ../byteplus/redis/ssl_resource_gen_test.go
+//go:generate go run generators/resource/main.go -resource bytepluscc_fwcenter_vpc_fire_wall -ccschema ../service/cloudcontrol/schemas/Byteplus_FWCenter_VPCFireWall.json -package fwcenter -- ../byteplus/fwcenter/vpc_fire_wall_resource_gen.go ../byteplus/fwcenter/vpc_fire_wall_resource_gen_test.go
+//go:generate go run generators/resource/main.go -resource bytepluscc_filenas_permission_group -ccschema ../service/cloudcontrol/schemas/Byteplus_FileNAS_PermissionGroup.json -package filenas -- ../byteplus/filenas/permission_group_resource_gen.go ../byteplus/filenas/permission_group_resource_gen_test.go
+//go:generate go run generators/resource/main.go -resource bytepluscc_apig_route -ccschema ../service/cloudcontrol/schemas/Byteplus_APIG_Route.json -package apig -- ../byteplus/apig/route_resource_gen.go ../byteplus/apig/route_resource_gen_test.go
 
 package provider
 

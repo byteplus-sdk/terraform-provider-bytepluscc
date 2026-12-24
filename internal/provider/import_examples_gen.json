@@ -1558,5 +1558,20 @@
         "resource": "bytepluscc_redis_ssl",
         "identifier": ["InstanceId"],
         "path": "./examples/resources/bytepluscc_redis_ssl/import.sh"
+    },
+    {
+        "resource": "bytepluscc_fwcenter_vpc_fire_wall",
+        "identifier": ["VpcFirewallId"],
+        "path": "./examples/resources/bytepluscc_fwcenter_vpc_fire_wall/import.sh"
+    },
+    {
+        "resource": "bytepluscc_filenas_permission_group",
+        "identifier": ["PermissionGroupId","FileSystemType"],
+        "path": "./examples/resources/bytepluscc_filenas_permission_group/import.sh"
+    },
+    {
+        "resource": "bytepluscc_apig_route",
+        "identifier": ["RouteId"],
+        "path": "./examples/resources/bytepluscc_apig_route/import.sh"
     }
 ]

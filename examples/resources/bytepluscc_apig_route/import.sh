@@ -1,0 +1,1 @@
+$ terraform import bytepluscc_apig_route.example "route_id"
