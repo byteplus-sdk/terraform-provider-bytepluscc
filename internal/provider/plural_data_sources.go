@@ -313,6 +313,9 @@
 //go:generate go run generators/plural-data-source/main.go -data-source bytepluscc_cloudtrail_trails -cctype Byteplus::CloudTrail::Trail -package cloudtrail ../byteplus/cloudtrail/trail_plural_data_source_gen.go ../byteplus/cloudtrail/trail_plural_data_source_gen_test.go
 //go:generate go run generators/plural-data-source/main.go -data-source bytepluscc_securitycenter_baseline_check_configs -cctype Byteplus::SecurityCenter::BaselineCheckConfig -package securitycenter ../byteplus/securitycenter/baseline_check_config_plural_data_source_gen.go ../byteplus/securitycenter/baseline_check_config_plural_data_source_gen_test.go
 //go:generate go run generators/plural-data-source/main.go -data-source bytepluscc_redis_ssls -cctype Byteplus::Redis::Ssl -package redis ../byteplus/redis/ssl_plural_data_source_gen.go ../byteplus/redis/ssl_plural_data_source_gen_test.go
+//go:generate go run generators/plural-data-source/main.go -data-source bytepluscc_fwcenter_vpc_fire_walls -cctype Byteplus::FWCenter::VpcFirewall -package fwcenter ../byteplus/fwcenter/vpc_fire_wall_plural_data_source_gen.go ../byteplus/fwcenter/vpc_fire_wall_plural_data_source_gen_test.go
+//go:generate go run generators/plural-data-source/main.go -data-source bytepluscc_filenas_permission_groups -cctype Byteplus::FileNAS::PermissionGroup -package filenas ../byteplus/filenas/permission_group_plural_data_source_gen.go ../byteplus/filenas/permission_group_plural_data_source_gen_test.go
+//go:generate go run generators/plural-data-source/main.go -data-source bytepluscc_apig_routes -cctype Byteplus::APIG::Route -package apig ../byteplus/apig/route_plural_data_source_gen.go ../byteplus/apig/route_plural_data_source_gen_test.go
 
 package provider
 

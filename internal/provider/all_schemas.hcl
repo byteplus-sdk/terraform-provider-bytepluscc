@@ -1262,3 +1262,15 @@ resource_schema "byteplus_securitycenter_baseline_check_config" {
 resource_schema "byteplus_redis_ssl" {
   cloudcontrol_type_name = "Byteplus::Redis::Ssl"
 }
+
+resource_schema "byteplus_fwcenter_vpc_fire_wall" {
+  cloudcontrol_type_name = "Byteplus::FWCenter::VPCFireWall"
+}
+
+resource_schema "byteplus_filenas_permission_group" {
+  cloudcontrol_type_name = "Byteplus::FileNAS::PermissionGroup"
+}
+
+resource_schema "byteplus_apig_route" {
+  cloudcontrol_type_name = "Byteplus::APIG::Route"
+}
