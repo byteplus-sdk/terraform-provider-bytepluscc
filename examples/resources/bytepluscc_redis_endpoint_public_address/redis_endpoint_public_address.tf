@@ -1,5 +1,5 @@
 resource "bytepluscc_redis_endpoint_public_address" "RedisEndpointPublicAddressDemo" {
-  instance_id = "redis-cnlfii2cw1xxxxxx"
+  instance_id = "redis-demo-instance"
+  eip_id      = "eip-demo-address"
   port        = 6379
-  eip_id      = "eip-w08rcc38bsw0865yxxxxx"
 }

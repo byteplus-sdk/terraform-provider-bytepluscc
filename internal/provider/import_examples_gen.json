@@ -521,7 +521,7 @@
     },
     {
         "resource": "bytepluscc_redis_endpoint_public_address",
-        "identifier": ["InstanceId","EipId"],
+        "identifier": ["InstanceId"],
         "path": "./examples/resources/bytepluscc_redis_endpoint_public_address/import.sh"
     },
     {
@@ -1573,5 +1573,10 @@
         "resource": "bytepluscc_apig_route",
         "identifier": ["RouteId"],
         "path": "./examples/resources/bytepluscc_apig_route/import.sh"
+    },
+    {
+        "resource": "bytepluscc_hbase_allow_list",
+        "identifier": ["AllowListId"],
+        "path": "./examples/resources/bytepluscc_hbase_allow_list/import.sh"
     }
 ]

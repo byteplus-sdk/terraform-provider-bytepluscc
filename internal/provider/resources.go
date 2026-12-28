@@ -317,6 +317,7 @@
 //go:generate go run generators/resource/main.go -resource bytepluscc_fwcenter_vpc_fire_wall -ccschema ../service/cloudcontrol/schemas/Byteplus_FWCenter_VPCFireWall.json -package fwcenter -- ../byteplus/fwcenter/vpc_fire_wall_resource_gen.go ../byteplus/fwcenter/vpc_fire_wall_resource_gen_test.go
 //go:generate go run generators/resource/main.go -resource bytepluscc_filenas_permission_group -ccschema ../service/cloudcontrol/schemas/Byteplus_FileNAS_PermissionGroup.json -package filenas -- ../byteplus/filenas/permission_group_resource_gen.go ../byteplus/filenas/permission_group_resource_gen_test.go
 //go:generate go run generators/resource/main.go -resource bytepluscc_apig_route -ccschema ../service/cloudcontrol/schemas/Byteplus_APIG_Route.json -package apig -- ../byteplus/apig/route_resource_gen.go ../byteplus/apig/route_resource_gen_test.go
+//go:generate go run generators/resource/main.go -resource bytepluscc_hbase_allow_list -ccschema ../service/cloudcontrol/schemas/Byteplus_HBase_AllowList.json -package hbase -- ../byteplus/hbase/allow_list_resource_gen.go ../byteplus/hbase/allow_list_resource_gen_test.go
 
 package provider
 
