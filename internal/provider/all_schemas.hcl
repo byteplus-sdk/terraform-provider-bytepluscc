@@ -1274,3 +1274,7 @@ resource_schema "byteplus_filenas_permission_group" {
 resource_schema "byteplus_apig_route" {
   cloudcontrol_type_name = "Byteplus::APIG::Route"
 }
+
+resource_schema "byteplus_hbase_allow_list" {
+  cloudcontrol_type_name = "Byteplus::HBase::AllowList"
+}

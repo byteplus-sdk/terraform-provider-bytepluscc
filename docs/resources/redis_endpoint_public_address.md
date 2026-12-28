@@ -13,9 +13,9 @@ Enable public network access so that devices outside the VPC can access the Redi
 
 ```terraform
 resource "bytepluscc_redis_endpoint_public_address" "RedisEndpointPublicAddressDemo" {
-  instance_id = "redis-cnlfii2cw1xxxxxx"
+  instance_id = "redis-demo-instance"
+  eip_id      = "eip-demo-address"
   port        = 6379
-  eip_id      = "eip-w08rcc38bsw0865yxxxxx"
 }
 ```
 
@@ -46,5 +46,5 @@ resource "bytepluscc_redis_endpoint_public_address" "RedisEndpointPublicAddressD
 Import is supported using the following syntax:
 
 ```shell
-$ terraform import bytepluscc_redis_endpoint_public_address.example "instance_id|eip_id"
+$ terraform import bytepluscc_redis_endpoint_public_address.example "instance_id"
 ```
